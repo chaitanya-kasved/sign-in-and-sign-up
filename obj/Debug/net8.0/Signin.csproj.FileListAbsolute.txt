@@ -1,0 +1,14 @@
+/home/ubuntu/Desktop/Signin/bin/Debug/net8.0/Signin
+/home/ubuntu/Desktop/Signin/bin/Debug/net8.0/Signin.deps.json
+/home/ubuntu/Desktop/Signin/bin/Debug/net8.0/Signin.runtimeconfig.json
+/home/ubuntu/Desktop/Signin/bin/Debug/net8.0/Signin.dll
+/home/ubuntu/Desktop/Signin/bin/Debug/net8.0/Signin.pdb
+/home/ubuntu/Desktop/Signin/obj/Debug/net8.0/Signin.GeneratedMSBuildEditorConfig.editorconfig
+/home/ubuntu/Desktop/Signin/obj/Debug/net8.0/Signin.AssemblyInfoInputs.cache
+/home/ubuntu/Desktop/Signin/obj/Debug/net8.0/Signin.AssemblyInfo.cs
+/home/ubuntu/Desktop/Signin/obj/Debug/net8.0/Signin.csproj.CoreCompileInputs.cache
+/home/ubuntu/Desktop/Signin/obj/Debug/net8.0/Signin.dll
+/home/ubuntu/Desktop/Signin/obj/Debug/net8.0/refint/Signin.dll
+/home/ubuntu/Desktop/Signin/obj/Debug/net8.0/Signin.pdb
+/home/ubuntu/Desktop/Signin/obj/Debug/net8.0/Signin.genruntimeconfig.cache
+/home/ubuntu/Desktop/Signin/obj/Debug/net8.0/ref/Signin.dll
